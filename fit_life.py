@@ -1,5 +1,4 @@
 # Проект FitLife - MVP версия 1.0
-
 # 1. Знакомство
 user_name = input("Ваше имя: ")
 user_age = int(input("Ваш возраст: "))
